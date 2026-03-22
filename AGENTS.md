@@ -147,6 +147,12 @@ All agents place their artifacts inside the task directory (`tasks/[dir]/`):
 | `qa-verdict.md` | QA Engineer | QA pass/fail verdict with reasoning |
 | `final-verdict.md` | Business Analyst | Final decision on task readiness |
 
+## Git Commits Policy
+
+- **Never** include `Co-authored-by` trailers referencing any LLM or AI assistant (e.g., Junie, Copilot, ChatGPT, Claude, etc.)
+- **Never** mention any LLM or AI tool in commit messages, commit bodies, or trailers
+- Commit messages must appear as if written entirely by a human developer
+
 ## Code Quality Standards
 
 All agents must ensure:
