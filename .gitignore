@@ -42,3 +42,6 @@ coverage/
 .cache
 .parcel-cache
 .turbo
+
+# MCP config (contains secrets)
+.mcp.json
