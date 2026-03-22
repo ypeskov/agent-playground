@@ -1,0 +1,111 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #282c34;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.features {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.features h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #282c34;
+}
+
+.instructions {
+  list-style-position: inside;
+  font-size: 1.1rem;
+  line-height: 2;
+  color: #555;
+}
+
+.cta {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.play-button {
+  display: inline-block;
+  padding: 1rem 3rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  background-color: #007bff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.play-button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.tech-stack {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tech-stack h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #282c34;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+}
+
+.tech-list li {
+  background-color: #f0f0f0;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 500;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .features,
+  .tech-stack {
+    padding: 1.5rem;
+  }
+
+  .play-button {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+}

@@ -1,16 +1,36 @@
 {
-  "name": "AI-Jetbrains-Playground",
+  "name": "guess-the-number-spa",
   "version": "1.0.0",
-  "description": "",
-  "main": "dist/index.js",
+  "description": "A modern React SPA for the Guess the Number game, built with Vite, TypeScript, and TanStack",
+  "type": "module",
   "scripts": {
-    "build": "tsc",
-    "start": "npm run build && node dist/index.js"
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "format": "prettier --write \"src/**/*.{ts,tsx,json,css,md}\""
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.94.5",
+    "@tanstack/react-router": "^1.168.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
   },
   "devDependencies": {
-    "typescript": "^5.5.3"
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^25.5.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.57.1",
+    "vite": "^8.0.1"
   },
   "private": true
 }
