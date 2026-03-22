@@ -22,6 +22,9 @@
     "noImplicitAny": true,
     "strictNullChecks": true,
 
+    /* Vitest globals */
+    "types": ["vitest/globals"],
+
     /* Path aliases */
     "baseUrl": ".",
     "paths": {

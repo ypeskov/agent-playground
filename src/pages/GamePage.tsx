@@ -1,27 +1,31 @@
+import { useGame } from '@/hooks/useGame';
+import GameStatus from '@/components/GameStatus';
+import GuessInput from '@/components/GuessInput';
+import GuessList from '@/components/GuessList';
+import GameControls from '@/components/GameControls';
 import './GamePage.css';
 
 function GamePage() {
+  const { state, guess, reset, attemptsCount } = useGame();
+
   return (
     <div className="game-page">
       <section className="game-container">
-        <h2>Game Page</h2>
-        <p className="placeholder-text">
-          This is a placeholder for the game implementation.
-        </p>
-        <p className="info-text">
-          The game logic will be implemented in a future task. This page demonstrates
-          that routing is working correctly and the application structure is in place.
-        </p>
-        <div className="placeholder-box">
-          <h3>Coming Soon:</h3>
-          <ul>
-            <li>Number guessing game logic</li>
-            <li>Input field for guesses</li>
-            <li>Feedback on guesses (higher/lower)</li>
-            <li>Score tracking</li>
-            <li>Reset game functionality</li>
-          </ul>
-        </div>
+        <h2>Guess the Number</h2>
+        <GameStatus
+          status={state.status}
+          attemptsCount={attemptsCount}
+          minNumber={state.minNumber}
+          maxNumber={state.maxNumber}
+        />
+        <GuessInput
+          onGuess={guess}
+          disabled={state.status === 'won'}
+          minNumber={state.minNumber}
+          maxNumber={state.maxNumber}
+        />
+        <GuessList guesses={state.guesses} />
+        <GameControls status={state.status} onReset={reset} />
       </section>
     </div>
   );
